@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="Stylesheet "href="index.css">
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <a href="#">DASHBOARD</a>
+            <a href="#" id="pl">PRODUCT LIST</a>
+            <a href="#">USERS</a>
+            <a href="#">ORDERS</a>
+             <a href="#"><button class="addbtn">+ADD PRODUCT</button></a>
+            <a href="#"><button class="theme">Light</button></a>
+            </div>
+        <div class="main">
+        <div class="firsthalf">
+             <div class="products">total products</div>
+             <div class="orders">total - orders</div>
+             <div class="users">total - users</div>
+        </div>
+        <div class="secondhalf">
+
+          <table id="pl-table">
+            <thead>
+                <tr>
+                  <th contenteditable="True">NAME</th> 
+                  <th contenteditable="True">QUANTITY</th>  
+                  <th contenteditable="True">PRICE</th> 
+                  <th contenteditable="True">ACTIONS</th> 
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                  <td>Laptop</td>
+                 <td>50000</td>
+                 <td>10</td>
+                 <td>
+        <button class="edit">Edit</button>
+        <button class="del">Delete</button>
+               </td>  
+                </tr>
+                      <tr>
+                  <td>Laptop</td>
+                 <td>50000</td>
+                 <td>10</td>
+                 <td>
+               <button class="edit">Edit</button>
+        <button class="del">Delete</button>      </td>  
+                </tr>
+                      <tr>
+                  <td>Laptop</td>
+                 <td>50000</td>
+                 <td>10</td>
+                 <td>
+               <button class="edit" >Edit</button>
+        <button class="del">Delete</button>
+               </td>  
+                </tr>
+                 <tr>
+                  <td>Laptop</td>
+                 <td>50000</td>
+                 <td>10</td>
+                 <td>
+                <button class="edit">Edit</button>
+        <button class="del">Delete</button>
+               </td>  
+                </tr>
+            </tbody>
+          </table>
+
+        </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
